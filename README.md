@@ -294,7 +294,7 @@ npm run dev
 | 前端 | http://localhost:5173 | React 应用（Vite HMR） |
 | 后端 | http://localhost:3001 | Express API 服务 |
 
-浏览器打开 http://localhost:5173，输入任意用户名登录，选择一个 Agent，开始对话。
+浏览器打开 <http://localhost:5173>，输入任意用户名登录，选择一个 Agent，开始对话。
 
 > Vite 开发服务器将所有 `/api` 请求代理到后端，开发阶段无需处理跨域。
 
